@@ -87,6 +87,15 @@ export const EPISODES: Episode[] = [
     cards: [],
   },
   {
+    id: "WT-BlancDeBlancsNoirs",
+    series: "wine-tips",
+    photo: "store.jpg",
+    introTitle: ["Champagne:", "Blanc de Blancs or", "Blanc de Noirs?"],
+    introSeconds: 3,
+    outroSeconds: 3,
+    cards: [],
+  },
+  {
     // Sample episode to preview the Wine Tips templates
     id: "WT-Sample",
     series: "wine-tips",

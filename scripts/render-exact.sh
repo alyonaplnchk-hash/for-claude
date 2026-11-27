@@ -14,8 +14,8 @@ trap 'rm -rf "$seq"' EXIT
 case " $* " in
   *--browser-executable*) ;;
   *)
-    hs=/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell
-    [ -x "$hs" ] && set -- "$@" --browser-executable="$hs"
+    hs="$(bash "$(dirname "$0")/find-browser.sh")"
+    [ -n "$hs" ] && set -- "$@" --browser-executable="$hs"
     ;;
 esac
 

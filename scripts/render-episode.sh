@@ -10,8 +10,8 @@ outdir="out/$episode"
 mkdir -p "$outdir"
 
 browser=()
-hs=/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell
-[ -x "$hs" ] && browser=(--browser-executable="$hs")
+hs="$(bash scripts/find-browser.sh)"
+[ -n "$hs" ] && browser=(--browser-executable="$hs")
 
 ids=$(npx remotion compositions --quiet "${browser[@]}" 2>/dev/null | tr ' ' '\n' | grep "^$episode-" || true)
 if [ -z "$ids" ]; then

@@ -164,7 +164,7 @@ Check the final frame (frame 89 for 3 s): measure the title's side margins
 Rendering takes ~2 minutes per part, so check stills first:
 
 ```bash
-HS=/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell
+HS="$(bash scripts/find-browser.sh)"
 npx remotion still <id>-1-Card /tmp/preview.png --frame=170 --scale=0.5 --browser-executable=$HS
 ```
 
